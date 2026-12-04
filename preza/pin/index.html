@@ -107,6 +107,14 @@ body{display:grid;place-items:center;user-select:none}
 .pk span{position:absolute;left:1.8cqw;bottom:1.8cqw;font:600 1.6cqw/1.35 MR}
 .pk[data-s]{transform:translateX(6cqw)}
 .pk[data-s].on{transform:none}
+.spin{position:absolute;animation:spin 22s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lp{position:absolute;translate:-50% -50%;display:flex;flex-direction:column;align-items:center;gap:.45cqw;background:#000;padding:.5cqw .9cqw;transition:opacity .5s var(--ease)}
+.lp svg{width:4cqw;height:4cqw;fill:none;stroke:#fff;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:stroke .4s}
+.lp span{font:700 1.6cqw/1.1 MR;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.lp.lit{opacity:.3}.lp.lit.hit{opacity:1}.lp.hit svg{stroke:var(--lime)}
+.meme{position:absolute;border-radius:.9cqw;overflow:hidden}
+.meme video{width:100%;height:100%;object-fit:contain;display:block}
 #notes{display:none}
 body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:#111;color:#ddd;font:14px/1.4 MR;z-index:9}
 </style></head><body>
@@ -114,7 +122,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- ═════ РАЗДЕЛ 1. Зацепка и для кого ═════ -->
 <section class="slide" data-steps="2" data-say="Раздел 1 · Смотри. Я даю агенту одну ссылку на бизнес. (→) Он сам открывает карты, читает отзывы, смотрит их Инстаграм.">
-  <div class="big scr" data-s="0" style="left:0;top:0">Одна<br>ссылка —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0">Даю агенту<br>одну ссылку —</div>
   <div class="tabs" style="right:0;top:.3cqw;width:36cqw"><span class="tab w">Агенту</span><span class="tab">Одна ссылка</span></div>
   <div class="inp" style="left:0;top:15.4cqw;width:62cqw;height:6.6cqw">
     <div class="tx" data-type='Сделай сайт этому бизнесу. Ссылка: <span class="lnk">Google Карты</span>' data-ts="1"><span class="ph">Напиши агенту…</span></div>
@@ -246,7 +254,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 
 <section class="slide" data-steps="6" data-say="Раздел 3 · А вот сайты, которые агенты сделали другим ученикам. (→) Суши в Варшаве. (→) Бургерная во Львове. (→) Шиномонтаж в Германии. (→) Работа водителям в США. (→) Цветочная мастерская. (→) Всего сорок три сайта. Это не у всех так. Это у тех, кто прошёл шаги и реально понёс работу людям.">
-  <div class="big scr" data-s="0" style="left:0;top:0">Сайты<br>учеников —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.6cqw">Эти сайты<br>сделали агенты —</div>
   <div class="tabs" style="right:0;top:.3cqw;width:40cqw"><span class="tab w">Сделали агенты</span></div>
   <div class="t" style="left:0;top:13.4cqw;width:58cqw;height:42.85cqw">
     <div class="dev" style="left:3cqw;top:4cqw;width:41cqw"><div class="mac-lid"><div class="notch"></div><div class="mac-scr">
@@ -303,12 +311,13 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- ═════ РАЗДЕЛ 6. Механизм: P1 кто я ═════ -->
 <section class="slide" data-steps="3" data-say="Раздел 6 · P1 · Пару слов, почему меня стоит слушать. (→) Я четырнадцать лет в практике. (→) Через мои потоки прошло триста восемьдесят девять человек. (→) Семьдесят три из них учились у меня в двух потоках и больше. То, что я покажу, не теория. Это то, что каждую неделю делают наши ученики.">
-  <div class="big scr" data-s="0" style="left:0;top:0">Почему меня<br>слушать —</div>
-  <div class="tabs" style="right:0;top:.3cqw;width:30cqw"><span class="tab w">Влад Ясько</span></div>
-  <div class="t" data-s="1" style="left:0;top:14.4cqw;width:32.6cqw;height:30cqw"><div class="num" style="left:0;top:1cqw;font-size:12cqw"><b data-to="14">14</b></div><div class="who" style="left:0;top:16cqw"><b>лет в практике</b></div></div>
-  <div class="t sep" data-s="2" style="left:33.7cqw;top:14.4cqw;width:32.6cqw;height:30cqw"><div class="num" style="left:2cqw;top:1cqw;font-size:12cqw"><b data-to="389">389</b></div><div class="who" style="left:2cqw;top:16cqw"><b>человек учились<br>у меня</b></div></div>
-  <div class="t sep" data-s="3" style="left:67.4cqw;top:14.4cqw;width:32.6cqw;height:30cqw"><div class="num" style="left:2cqw;top:1cqw;font-size:12cqw"><b data-to="73">73</b></div><div class="who" style="left:2cqw;top:16cqw"><b>из них в двух<br>потоках и больше</b></div></div>
-  <div class="t kin" style="left:0;top:46cqw;width:100cqw;height:10.25cqw"><div>Не теория · Каждую неделю делают ученики · Не теория · Каждую неделю делают ученики · </div><div>14 лет · 389 учились · 73 в двух потоках · 14 лет · 389 учились · 73 в двух потоках · </div></div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.4cqw">Почему меня<br>стоит слушать —</div>
+  <div class="t vid" style="left:64.2cqw;top:9.4cqw;width:35.8cqw;height:38.39cqw"><video muted playsinline loop autoplay preload="auto" src="../../a/v/vlad-efir.mp4"></video></div>
+  <div class="who" style="left:64.2cqw;top:49cqw"><b>Влад Ясько</b><span>на эфире с учениками</span></div>
+  <div class="t" data-s="1" style="left:0;top:12.4cqw;width:62cqw;height:10.4cqw"><div class="num" style="left:0;top:0;font-size:8.4cqw"><b data-to="14">14</b></div><div class="who" style="left:22cqw;top:3cqw"><b>лет в практике</b></div></div>
+  <div class="t" data-s="2" style="left:0;top:23.4cqw;width:62cqw;height:10.4cqw;box-shadow:inset 0 1px 0 rgba(255,255,255,.28)"><div class="num" style="left:0;top:.6cqw;font-size:8.4cqw"><b data-to="389">389</b></div><div class="who" style="left:22cqw;top:3.6cqw"><b>человек учились у меня</b></div></div>
+  <div class="t" data-s="3" style="left:0;top:34.4cqw;width:62cqw;height:10.4cqw;box-shadow:inset 0 1px 0 rgba(255,255,255,.28)"><div class="num" style="left:0;top:.6cqw;font-size:8.4cqw"><b data-to="73">73</b></div><div class="who" style="left:22cqw;top:3.6cqw"><b>из них учились в двух<br>потоках и больше</b></div></div>
+  <div class="t kin" style="left:0;top:46.6cqw;width:62cqw;height:9.65cqw"><div>Не теория · Это каждую неделю делают ученики · Не теория · Это каждую неделю делают ученики · </div><div>14 лет · 389 учились · 73 в двух потоках · 14 лет · 389 учились · 73 в двух потоках · </div></div>
 </section>
 
 <!-- P2 обещание -->
@@ -323,17 +332,16 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- P3 ловушка -->
 <section class="slide" data-steps="7" data-say="Раздел 6 · P3 · Вот куда все попадают. (→) Человек учит нейросеть. (→) Пытается сам сделать сайт. (→) Выходит долго и криво. Стыдно показывать. (→) Бросает. (→) Покупает следующий курс, думает, дело в нейросети. (→) Опять сам, опять криво. (→) А дело не в нейросети. Тебе не нужно уметь делать сайт. Тебе нужно уметь поставить задачу тому, кто умеет, и найти, кому это продать. Тебе про это не говорили, потому что курсам выгодно, чтобы ты учился вечно.">
-  <div class="big scr" data-s="0" style="left:0;top:0">Ловушка —</div>
-  <div class="tabs" style="right:0;top:.3cqw;width:30cqw"><span class="tab w">Куда все попадают</span></div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.6cqw">Вот куда<br>все попадают —</div>
   <div data-s="0" data-e="7">
-    <div class="ring" style="left:38cqw;top:9.5cqw;width:46cqw;height:46cqw"></div>
-    <span class="tab lit cp" data-lit="1" style="left:61cqw;top:9.5cqw;font-size:1.7cqw">Учишь нейросеть</span>
-    <span class="tab lit cp" data-lit="2" style="left:83.5cqw;top:25.6cqw;font-size:1.7cqw">Делаешь сам</span>
-    <span class="tab lit cp" data-lit="3" style="left:75cqw;top:51cqw;font-size:1.7cqw">Долго и криво</span>
-    <span class="tab lit cp" data-lit="4" style="left:47cqw;top:51cqw;font-size:1.7cqw">Бросаешь</span>
-    <span class="tab lit cp" data-lit="5" style="left:38.5cqw;top:25.6cqw;font-size:1.7cqw">Новый курс</span>
-    <div class="num cp" data-s="6" style="left:61cqw;top:32.5cqw;font-size:5cqw;text-align:center">↻<small>и снова по кругу</small></div>
-    <div class="para" style="left:0;top:16cqw;width:28cqw">Учишь нейросеть. Делаешь сам. Долго и криво. Бросаешь. Новый курс.</div>
+    <svg class="spin" viewBox="0 0 100 100" style="left:45.4cqw;top:12.6cqw;width:41.2cqw;height:41.2cqw"><circle cx="50" cy="50" r="49" fill="none" stroke="rgba(255,255,255,.55)" stroke-width=".5" stroke-dasharray="2 2.2"/><path d="M50 1l-3.2-2.4M50 1l-3.2 2.4" stroke="#9cfa84" stroke-width=".9" fill="none" transform="rotate(30 50 50)"/><path d="M50 1l-3.2-2.4M50 1l-3.2 2.4" stroke="#9cfa84" stroke-width=".9" fill="none" transform="rotate(150 50 50)"/><path d="M50 1l-3.2-2.4M50 1l-3.2 2.4" stroke="#9cfa84" stroke-width=".9" fill="none" transform="rotate(270 50 50)"/></svg>
+    <div class="lp lit" data-lit="1" style="left:66.0cqw;top:12.6cqw"><svg viewBox="0 0 24 24"><path d="M3 5.5C5.5 4 8.5 4 12 6c3.5-2 6.5-2 9-.5V19c-2.5-1.5-5.5-1.5-9 .5-3.5-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></svg><span>Учишь нейросеть</span></div>
+    <div class="lp lit" data-lit="2" style="left:85.6cqw;top:26.8cqw"><svg viewBox="0 0 24 24"><path d="M14.5 5.5a4 4 0 0 0 4.9 4.9L21 12l-3 3-1.6-1.6a4 4 0 0 0-4.9-4.9"/><path d="M12.6 11.4 4 20"/><path d="m3 21 1-1"/></svg><span>Делаешь сам</span></div>
+    <div class="lp lit" data-lit="3" style="left:78.1cqw;top:49.9cqw"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>Долго и криво</span></div>
+    <div class="lp lit" data-lit="4" style="left:53.9cqw;top:49.9cqw"><svg viewBox="0 0 24 24"><path d="M9 4H5v16h4"/><path d="M14 8l4 4-4 4"/><path d="M18 12H9"/></svg><span>Бросаешь</span></div>
+    <div class="lp lit" data-lit="5" style="left:46.4cqw;top:26.8cqw"><svg viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h10.8L21 8H7"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></svg><span>Новый курс</span></div>
+    <div class="meme" style="left:0;top:12.6cqw;width:35cqw;height:35cqw"><video muted playsinline loop autoplay preload="auto" src="../../a/memy/homyak-koleso.mp4"></video></div>
+    <div class="big" data-s="6" style="left:0;top:49.4cqw;font-size:3cqw;color:var(--lime)">И снова по кругу ↻</div>
   </div>
   <div data-s="7">
     <div class="big" style="left:0;top:15cqw;font-size:7cqw">Не делать.</div>
@@ -344,8 +352,8 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- P4 план: 4 шага -->
 <section class="slide" data-steps="4" data-say="Раздел 6 · P4 · Вот что работает. Четыре шага, и именно в таком порядке. (→) Найти, (→) договориться, (→) сделать, (→) сдать. На каждом шаге работает свой агент. Покажу каждого живьём.">
-  <div class="big scr" data-s="0" style="left:0;top:0">AI-Оператор —</div>
-  <div class="tabs" style="right:0;top:.3cqw;width:30cqw"><span class="tab w">4 шага по порядку</span></div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.9cqw">Четыре шага по порядку —</div>
+  <div class="tabs" style="right:0;top:.3cqw;width:30cqw"><span class="tab w">AI-Оператор</span></div>
   <div class="t white lit" data-lit="1" style="left:0;top:9.4cqw;width:24.4cqw;height:34cqw"><img class="fill" src="../../a/gen-pin/agent-ohotnik-fashion.jpg" alt=""></div>
   <div class="t white lit" data-lit="2" style="left:25.2cqw;top:9.4cqw;width:24.4cqw;height:34cqw"><img class="fill" src="../../a/gen-pin/agent-prodavec-fashion.jpg" alt=""></div>
   <div class="t white lit" data-lit="3" style="left:50.4cqw;top:9.4cqw;width:24.4cqw;height:34cqw">
@@ -364,7 +372,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- Шаг 1. Найти: Охотник -->
 <section class="slide" data-steps="6" data-say="Раздел 6 · Шаг 1 · Первое, где все сыпятся: где взять клиентов. (→) Ты говоришь Охотнику только нишу и город. Например, барбершопы в Киеве. (→) Он прочёсывает карты, весь город. Находит сто сорок семь компаний. Сто восемнадцать подходят, двадцать один отсеивает и пишет почему. (→) Для каждой находит, где у неё дыра: нет записи онлайн, сайт не открывается с телефона. (→) Собирает телефон, WhatsApp, Telegram, Instagram. (→) И пишет каждой своё письмо по её фактам. (→) Тебе остаётся нажать «отправить». Большинство ищет клиентов вслепую и пишет всем одно и то же. Поэтому им не отвечают.">
-  <div class="big scr" data-s="0" style="left:0;top:0">01 Найти —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4cqw">Шаг 1. Найти клиентов —</div>
   <div class="tabs" style="right:0;top:.3cqw;width:36cqw"><span class="tab w">Охотник</span><span class="tab">Київ</span></div>
   <div class="t vid" style="left:0;top:9.4cqw;width:63cqw;height:35.44cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="auto" src="../../a/v/ohotnik-promo.mp4" data-seg='[[1,4,16],[2,16,22],[3,25,31],[4,22,25],[5,31,37],[6,37,38.8]]'></video></div>
   <div class="tabs l" style="left:0;top:46.4cqw;width:63cqw">
@@ -379,7 +387,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- Шаг 2. Договориться: Продавец -->
 <section class="slide" data-steps="2" data-say="Раздел 6 · Шаг 2 · Клиент ответил. Дальше Продавец. (→) Он отвечает сразу, днём и ночью, отвечает на вопросы и ведёт до записи или оплаты. (→) Глеб так и пишет: агент от начала до конца закрыл сделку, а я даже счёт не выставлял.">
-  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.6cqw">02 Договориться —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.2cqw">Шаг 2. Договориться —</div>
   <div class="tabs" style="right:0;top:.3cqw;width:30cqw"><span class="tab w">Продавец</span></div>
   <div class="need" data-s="1" style="left:0;top:9.4cqw;width:40cqw;height:46.85cqw">Нужна настоящая переписка AI-продавца:<br>сообщение клиента → ответ → вопрос о цене → ответ → «оплата получена»</div>
   <div class="tabs l" data-s="1" style="left:41.4cqw;top:9.4cqw;width:22cqw"><span class="tab w">Отвечает сразу</span><span class="tab">Днём и ночью</span><span class="tab">До записи или оплаты</span></div>
@@ -392,7 +400,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- Шаг 3. Сделать: вход -->
 <section class="slide" data-steps="1" data-say="Раздел 6 · Шаг 3 · Клиент заплатил. Теперь работу делают агенты. (→) Каждого покажу, как он работает по шагам: что ты даёшь, что он делает, что ты получаешь и сколько за это платят.">
-  <div class="big scr" data-s="0" style="left:0;top:0">03 Сделать —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.7cqw">Шаг 3. Работу делают агенты —</div>
   <div class="tabs l" data-s="1" style="left:0;top:8.4cqw;width:100cqw"><span class="tab w">Ты даёшь</span><span class="tab">Шаги агента</span><span class="tab">Получаешь</span><span class="tab">Сколько платят</span><span class="tab">Ученик</span></div>
   <div class="t white" style="left:0;top:14.4cqw;width:19.4cqw;height:34cqw"><img class="fill" src="../../a/gen-pin/agent-sajty-fashion.jpg" alt=""></div>
   <div class="t white" style="left:20.15cqw;top:14.4cqw;width:19.4cqw;height:34cqw"><img class="fill" src="../../a/gen-pin/agent-video-fashion.jpg" alt=""></div>
@@ -426,7 +434,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 
 <section class="slide" data-steps="6" data-say="Раздел 6 · Сайты · ученики живыми скринами: (→) Оля (→) Катя (→) Mykola (→) Валерия (→) Fedir (→) Дмитрий.">
-  <div class="big scr" data-s="0" style="left:0;top:0">Сайты · ученики —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.7cqw">Что пишут ученики про сайты —</div>
   <div class="msgt" data-s="1" style="left:0;top:9.4cqw;width:32.6cqw;height:22.9cqw"><img src="../../a/uch/msg/olya-1.jpg" alt=""></div>
   <div class="msgt" data-s="2" style="left:33.7cqw;top:9.4cqw;width:32.6cqw;height:22.9cqw"><img src="../../a/uch/msg/kate-1.jpg" alt=""></div>
   <div class="msgt" data-s="3" style="left:67.4cqw;top:9.4cqw;width:32.6cqw;height:22.9cqw"><img src="../../a/uch/msg/mykola.jpg" alt=""></div>
@@ -522,7 +530,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 
 <section class="slide" data-steps="2" data-say="Раздел 6 · SEO · Ученики. (→) Tetiana: первый клиент из ChatGPT. (→) Аня Коцур: клиента процитировали нейросети семьдесят три раза за три с половиной недели.">
-  <div class="big scr" data-s="0" style="left:0;top:0">SEO · ученики —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.1cqw">SEO: результаты учеников —</div>
   <div class="need" data-s="1" style="left:0;top:9.4cqw;width:36cqw;height:46.85cqw">Tetiana: первый клиент из ChatGPT.<br>Нужен скрин (t.me/c/4328142766/850, /624)</div>
   <div class="num" data-s="2" style="left:38cqw;top:9.4cqw;font-size:10cqw"><b data-to="73">73</b><small>раза клиента процитировали нейросети<br>за 3,5 недели · Аня Коцур</small></div>
   <div class="msgt" data-s="2" style="left:38cqw;top:27cqw;width:34cqw;height:29.25cqw"><img src="../../a/otz/c08_73267_102.jpg" alt=""></div>
@@ -531,7 +539,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- Шаг 4. Сдать -->
 <section class="slide" data-steps="5" data-say="Раздел 6 · Шаг 4 · (→) Ты проверяешь, (→) просишь правку обычными словами, (→) агент правит. (→) Отдаёшь клиенту. (→) Получаешь деньги. Всё.">
-  <div class="big scr" data-s="0" style="left:0;top:0">04 Сдать —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.3cqw">Шаг 4. Сдать работу —</div>
   <div class="tabs" style="right:0;top:.3cqw;width:30cqw"><span class="tab w">Это делаешь ты</span></div>
   <div class="t lit" data-lit="1" style="left:0;top:14.4cqw;width:19.4cqw;height:30cqw"><div class="num" style="left:0;top:0;font-size:4cqw">01</div><div class="big m" style="left:0;top:8cqw;font-size:1.9cqw">Проверил</div></div>
   <div class="t sep lit" data-lit="2" style="left:20.15cqw;top:14.4cqw;width:19.4cqw;height:30cqw"><div class="num" style="left:1.4cqw;top:0;font-size:4cqw">02</div><div class="big m" style="left:1.4cqw;top:8cqw;font-size:1.9cqw">Правка<br>словами</div></div>
@@ -543,7 +551,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- Итог плана -->
 <section class="slide" data-steps="1" data-say="Раздел 6 · итог плана · (→) Это вся система. Охотник находит, Продавец договаривается, агенты делают, ты сдаёшь.">
-  <div class="big scr" data-s="0" style="left:0;top:0">Вся система —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:5.4cqw">Это вся система —</div>
   <div class="t white lit" data-lit="1" style="left:0;top:9.4cqw;width:24.4cqw;height:34cqw"><img class="fill" src="../../a/gen-pin/agent-ohotnik-fashion.jpg" alt=""></div>
   <div class="t white lit" data-lit="1" style="left:25.2cqw;top:9.4cqw;width:24.4cqw;height:34cqw"><img class="fill" src="../../a/gen-pin/agent-prodavec-fashion.jpg" alt=""></div>
   <div class="t white lit" data-lit="1" style="left:50.4cqw;top:9.4cqw;width:24.4cqw;height:34cqw">
@@ -562,7 +570,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- P5 картинка дня -->
 <section class="slide" data-steps="5" data-say="Раздел 6 · P5 · Вот как это выглядит через пару месяцев. (→) Утром Охотник прислал двадцать компаний с готовыми письмами. (→) Ты отправил их за десять минут. (→) Двое ответили, с ними уже разговаривает Продавец. (→) Вечером агент собрал сайт, ты попросил одну правку, (→) отдал клиенту. Ты не сидел ночами над нейросетью и не учил код. Ты управлял. Вот что мы строим.">
-  <div class="big scr" data-s="0" style="left:0;top:0">Через пару<br>месяцев —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.6cqw">Твой день<br>через пару месяцев —</div>
   <div class="ed" style="right:0;top:2cqw">Ты<br>управлял</div>
   <div class="t lit" data-lit="1" style="left:0;top:14.4cqw;width:19.4cqw;height:41.85cqw"><div class="num" style="left:0;top:0;font-size:4.4cqw">9:00</div><div class="who" style="left:0;top:6cqw;width:18cqw"><b>20 компаний + письма</b><span>прислал Охотник</span></div><img src="../../a/gen-pin/agent-ohotnik-fashion.jpg" alt="" style="position:absolute;left:0;bottom:0;width:100%;height:21cqw;object-fit:contain;background:#fff;border-radius:.9cqw"></div>
   <div class="t sep lit" data-lit="2" style="left:20.15cqw;top:14.4cqw;width:19.4cqw;height:41.85cqw"><div class="num" style="left:1.4cqw;top:0;font-size:4.4cqw">9:10</div><div class="who" style="left:1.4cqw;top:6cqw;width:17cqw"><b>Отправлено</b><span>за десять минут</span></div></div>
@@ -685,7 +693,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- ═════ РАЗДЕЛ 9. Призыв ═════ -->
 <section class="slide" data-steps="7" data-say="Раздел 9 · Вот что сделать, если хочешь, чтобы агенты работали на тебя. (→) Нажми кнопку под этим видео. (→) Откроется бот, а в нём уже готовое сообщение Софии: «Хочу на AI-Оператор». Отправить займёт минуту. София ответит на твои вопросы. [Что дальше делает София и честный фильтр: ждёт её слов.] (→) Пакетов три. Bronze: один агент, четыре недели. (→) Silver: четыре агента, шесть недель. (→) Gold: все семь агентов, десять недель. [Цены ждут её «да».] (→) Старт пятнадцатого декабря. (→) [Гарантия одной строкой: ждёт её ответа.] Так что жми кнопку под видео и пиши Софии.">
-  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.6cqw">Жми кнопку —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:4.4cqw">Жми кнопку<br>под видео —</div>
   <div class="cta" data-lit="1" style="right:0;top:0;font-size:2cqw;padding:1.6cqw 3cqw">Хочу на AI-Оператор</div>
   <div class="para" data-s="1" style="right:0;top:7.4cqw;text-align:right">1 минута</div>
   <div class="need" data-s="2" data-e="3" style="left:0;top:13.4cqw;width:100cqw;height:28cqw">Нужен снимок бота @yasko_efir_bot: готовое сообщение Софии «Хочу на AI-Оператор»</div>
@@ -698,7 +706,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 
 <!-- ═════ РАЗДЕЛ 10. Видео закончилось, отзывы ═════ -->
 <section class="slide" data-steps="0" data-say="Раздел 10 · Всё, это видео закончилось. Сейчас я включу отзывы учеников, чтобы ты почувствовал, с какими людьми мы работаем. Смотреть не обязательно. Но если хочешь, смотри. И ещё раз: это не у всех так. Это у тех, кто прошёл шаги и реально понёс работу людям.">
-  <div class="big scr" data-s="0" style="left:0;top:0;font-size:7cqw">Видео<br>закончилось —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0;font-size:6cqw">Всё, это видео<br>закончилось —</div>
   <div class="ed" style="right:0;top:1cqw">Отзывы<br>учеников</div>
   <div class="msgt" style="left:0;top:26.8cqw;width:16cqw;height:28.44cqw"><img src="../../a/otz/p2_04.jpg" alt=""></div>
   <div class="msgt" style="left:16.8cqw;top:26.8cqw;width:16cqw;height:28.44cqw"><img src="../../a/otz/p3_01.jpg" alt=""></div>
@@ -721,7 +729,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="t kin" style="left:0;top:30cqw;width:64cqw;height:26.25cqw"><div>€3 000 с 2 клиентов · €3 000 с 2 клиентов · €3 000 с 2 клиентов · </div><div>Отзыв ученика · Отзыв ученика · Отзыв ученика · Отзыв ученика · </div><div>€3 000 с 2 клиентов · €3 000 с 2 клиентов · €3 000 с 2 клиентов · </div><div>Отзыв ученика · Отзыв ученика · Отзыв ученика · Отзыв ученика · </div></div>
 </section>
 <section class="slide" data-steps="4" data-say="Раздел 10 · между видео живые скрины сообщений: (→) Оля (→) Глеб (→) Катя (→) Mykola">
-  <div class="big scr" data-s="0" style="left:0;top:0">Пишут<br>ученики —</div>
+  <div class="big scr" data-s="0" style="left:0;top:0">Что пишут<br>ученики —</div>
   <div class="msgt" data-s="1" style="left:0;top:14.4cqw;width:24.4cqw;height:41.85cqw"><img src="../../a/uch/msg/olya-1.jpg" alt=""></div>
   <div class="msgt" data-s="2" style="left:25.2cqw;top:14.4cqw;width:24.4cqw;height:41.85cqw"><img src="../../a/uch/msg/gleb-3.jpg" alt=""></div>
   <div class="msgt" data-s="3" style="left:50.4cqw;top:14.4cqw;width:24.4cqw;height:41.85cqw"><img src="../../a/uch/msg/kate-1.jpg" alt=""></div>

@@ -134,9 +134,11 @@ function apply(dir){
 function robSetBefore(s){ // перед ходом: стоять там, где закончил прошлый шаг
   const keep=st; st=keep-1; robSet(s); st=keep;
 }
+/* ролики грузим только для текущего и следующего слайда, иначе 40 роликов грузятся разом */
+function warm(s){ if(!s) return; s.querySelectorAll('video').forEach(v=>{ if(v.preload!=='auto'){ v.preload='auto'; v.load(); } }) }
 function show(i,step,dir){
   S.forEach((s,k)=>{ if(k!==i){ s.classList.remove('cur'); s.querySelectorAll('video').forEach(v=>{cancelAnimationFrame(v._r);v.pause()}) } });
-  si=i; st=step; S[si].classList.add('cur'); S[si].querySelectorAll('video[autoplay]').forEach(v=>v.play().catch(()=>{})); apply(dir);
+  si=i; st=step; warm(S[si]); warm(S[si+1]); S[si].classList.add('cur'); S[si].querySelectorAll('video[autoplay]').forEach(v=>v.play().catch(()=>{})); apply(dir);
 }
 function next(){ if(st<steps(S[si])){st++; apply(1)} else if(si<S.length-1) show(si+1,0,1) }
 function prev(){ if(st>0){st--; apply(-1)} else if(si>0) show(si-1,steps(S[si-1]),0) }

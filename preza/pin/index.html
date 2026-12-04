@@ -7,9 +7,12 @@
 @font-face{font-family:MR;src:url(../../a/f/manrope.woff2) format('woff2');font-display:block}
 :root{--lime:#9cfa84;--ease:cubic-bezier(.45,0,.2,1)}
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;overflow:hidden;background:#000;-webkit-font-smoothing:antialiased;color:#fff}
+html,body{margin:0;height:100%;overflow:hidden;background:#0d0e0f;-webkit-font-smoothing:antialiased;color:#fff}
 body{display:grid;place-items:center;user-select:none}
 #stage{position:relative;width:min(100vw,calc(100vh*16/9));height:min(100vh,calc(100vw*9/16));background:#000;container-type:size;overflow:hidden}
+#stage{background:radial-gradient(62% 76% at 6% -4%,rgba(156,250,132,.05),rgba(0,0,0,0) 64%),radial-gradient(69% 84% at 42% 108%,rgba(0,196,255,.05),rgba(0,0,0,0) 66%),radial-gradient(49% 64% at 78% 30%,rgba(184,155,249,.03),rgba(0,0,0,0) 70%),#0d0e0f}
+#bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block}
+.tg{position:absolute;display:flex;gap:.6cqw;align-items:flex-end}.tg .av{flex:0 0 2.3cqw;height:2.3cqw;border-radius:50%;display:grid;place-items:center;font:600 1.05cqw/1 -apple-system,BlinkMacSystemFont,Roboto,sans-serif;color:#fff}.tg .bb{flex:1;min-width:0;background:#1d2733;border-radius:1cqw 1cqw 1cqw .3cqw;padding:.65cqw .95cqw .45cqw;font-family:-apple-system,BlinkMacSystemFont,Roboto,sans-serif;line-height:1.3;color:#fff;white-space:pre-line}.tg .bb b{display:block;font-weight:600;margin-bottom:.2cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tg .bb i{display:block;text-align:right;font-style:normal;font-size:.75cqw;color:rgba(255,255,255,.45);margin-top:.15cqw}
 #screen{position:absolute;left:3.2cqw;top:4.4cqw;width:74cqw;aspect-ratio:16/9}
 #vlad{position:absolute;left:79.6cqw;top:11.6cqw;width:17.6cqw;height:31.2cqw;border-radius:1.1cqw;box-shadow:inset 0 0 0 .08cqw #313131}
 .slide{position:absolute;inset:0;container-type:size;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility 0s .5s}
@@ -118,7 +121,7 @@ body{display:grid;place-items:center;user-select:none}
 #notes{display:none}
 body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:#111;color:#ddd;font:14px/1.4 MR;z-index:9}
 </style></head><body>
-<div id="stage"><div id="screen">
+<div id="stage"><canvas id="bg"></canvas><div id="screen">
 
 <!-- ═════ РАЗДЕЛ 1. Зацепка и для кого ═════ -->
 <!-- ═════ Начало: обложка и вход Влада; 8 блоков агентов (04.12 ночь) ═════ -->
@@ -515,7 +518,9 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="chip" data-s="2" style="left:0;top:33.4cqw">Что делает агент</div>
   <div class="para" data-s="2" style="left:0cqw;top:37.2cqw;width:47cqw;font-size:1.35cqw">Отвечает на вопросы голосом днём и ночью, снимает сомнения и ведёт к заявке</div>
   <div class="t vid" data-s="3" style="left:49.2cqw;top:9.6cqw;width:49.8cqw;height:24cqw"><video muted playsinline preload="none" src="../../a/otz-ag/roman-golos.mp4" data-seg='[[3, 0, null]]'></video></div>
-  <div class="para" data-s="3" style="left:49.2cqw;top:34.6cqw;width:50.8cqw;font-size:1.2cqw">Роман Суббота, риэлтор из Днепра, поставил голосового AI-помощника на экран в своём офисе: на клиентов эффект «что это?». Собрал сам на курсе AI-Маркетолог</div>
+  <div class="tg" data-s="3" style="left:49.2cqw;top:34.4cqw;width:50.8cqw"><span class="av" style="background:#3a9cc4">Р</span><div class="bb" style="font-size:1cqw"><b style="color:#6fc7e8">Роман Суббота</b>что бы разговаривать и просить выполнять задачи голосов и все это на экране<i>00:43</i></div></div>
+  <div class="tg" data-s="3" style="left:49.2cqw;top:40cqw;width:50.8cqw"><span class="av" style="background:#3a9cc4">Р</span><div class="bb" style="font-size:1cqw"><b style="color:#6fc7e8">Роман Суббота</b>у меня в офисе стоит, на клиентов еффект &quot;нихуясебе, что это&quot;))<i>00:45</i></div></div>
+  <div class="para" data-s="3" style="left:0cqw;top:43cqw;width:47cqw;font-size:1.15cqw">Роман Суббота, риэлтор из Днепра. Собрал голосового помощника сам на курсе AI-Маркетолог</div>
   <div class="t kin" style="left:0cqw;top:47.4cqw;width:100cqw;height:8.85cqw"><div>Консультант · Консультант · Консультант · Консультант · </div><div>обычными словами · обычными словами · обычными словами · обычными словами · </div><div>Консультант · Консультант · Консультант · Консультант · </div></div>
 </section>
 <section class="slide" data-steps="2" data-say="Как на нём зарабатывают. (→) Сборка консультанта стоит от пятисот до двух тысяч долларов плюс ведение. (→) И ты добавляешь его к сайту, который уже сделал клиенту. Это вторая услуга тому же бизнесу, нового клиента искать не надо.">
@@ -574,7 +579,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="row lit" data-lit="5" style="left:64.2cqw;top:43.6cqw;width:35.8cqw;align-items:flex-start"><span class="n" style="font-size:1.9cqw;width:2.75cqw;flex:0 0 auto">05</span><span class="x" style="font-size:1.35cqw;white-space:normal">Правка обычными словами</span></div>
   <div class="row lit" data-lit="6" style="left:64.2cqw;top:49cqw;width:35.8cqw;align-items:flex-start"><span class="n" style="font-size:1.9cqw;width:2.75cqw;flex:0 0 auto">06</span><span class="x" style="font-size:1.35cqw;white-space:normal">Агент: «Учёл»</span></div>
 </section>
-<section class="slide" data-steps="4" data-say="Насколько это легко. (→) Ты пишешь, какой сайт нужен, выбираешь дизайн и просишь правку словами. (→) Всё остальное делает агент. (→) Яна, агентство недвижимости, пишет: мой уровень в компьютере, это не знать, как нажать ладошку в зуме. А сработать с этим агентом, это что-то из мира фантастики. (→) Fedir: посидел ночку и сделал себе свой сайт.">
+<section class="slide" data-steps="4" data-say="Насколько это легко. (→) Ты пишешь, какой сайт нужен, выбираешь дизайн и просишь правку словами. (→) Всё остальное делает агент. (→) Яна, агентство недвижимости, пишет: мой уровень в компьютере, это не знать, как нажать ладошку в зуме. А сработать с этим агентом, это что-то из мира фантастики. (→) Fedir: посидел ночку и сделал себе свой сайт. А Юлия пишет: мне сложнее было установить агента, чем сайт создать.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
   <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Сайты</span><span class="tab">Что делаешь ты</span></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
@@ -585,7 +590,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="para" data-s="2" style="left:0cqw;top:37.2cqw;width:47cqw;font-size:1.35cqw">Разбирает бизнес, скачивает их фото, собирает сайт, проверяет его на телефоне и компьютере и правит по твоим словам</div>
   <div class="msgt" data-s="3" style="left:49.2cqw;top:9.6cqw;width:48.59cqw;height:30cqw"><img src="../../a/uch/msg/yana.jpg" alt=""></div>
   <div class="msgt" data-s="4" style="left:49.2cqw;top:40.6cqw;width:28.11cqw;height:14.6cqw"><img src="../../a/uch/msg/fedir.jpg" alt=""></div>
-  <div class="t kin" style="left:0cqw;top:47.4cqw;width:47cqw;height:8.85cqw"><div>Сайты · Сайты · Сайты · Сайты · </div><div>обычными словами · обычными словами · обычными словами · обычными словами · </div><div>Сайты · Сайты · Сайты · Сайты · </div></div>
+  <div class="tg" data-s="4" style="left:0cqw;top:43.2cqw;width:47cqw"><span class="av" style="background:#d6577d">Y</span><div class="bb" style="font-size:1.15cqw"><b style="color:#ef7a9c">Yuliia💚</b>Мені складніше було встановити агента, ніж сайт створити😆<i>09:08</i></div></div>
 </section>
 <section class="slide" data-steps="5" data-say="Как на этом зарабатывают. Сайт стоит от двухсот пятидесяти до полутора тысяч долларов за пакет. (→) Оля, таргетолог: три сайта трём клиентам. (→) Глеб: пятьсот пятьдесят за сайт и сто пятьдесят каждый месяц за ведение. (→) Anna продала сайт за двести пятьдесят, сделку взяла в Вайбере. (→) Роман, риэлтор из Днепра, продал шесть сайтов по пятьсот. (→) Таня продала сайт за десять тысяч гривен, Ярослав делает сайты виллам по триста долларов.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на агенте «Сайты»<br>зарабатывают —</div>
@@ -670,10 +675,14 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="row" data-s="1" style="left:0cqw;top:26.2cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">03</span><span class="x" style="font-size:1.9cqw;white-space:normal">Просишь правку словами</span></div>
   <div class="chip" data-s="2" style="left:0;top:33.4cqw">Что делает агент</div>
   <div class="para" data-s="2" style="left:0cqw;top:37.2cqw;width:47cqw;font-size:1.35cqw">Пишет сценарий, генерирует героев и сцены, ставит озвучку, монтирует и собирает готовый ролик</div>
-  <div class="t vid" data-s="3" style="left:49.2cqw;top:9.6cqw;width:22cqw;height:39.11cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700578.mp4" data-seg='[[3, 0, null]]'></video></div>
-  <div class="para" data-s="3" style="left:72.4cqw;top:9.6cqw;width:27.6cqw;font-size:1.2cqw">Елена, салон красоты: ролик к «Чёрной пятнице». Героев и кадры сделала в ChatGPT бесплатно, видео из картинок в Google Flow, озвучки и актёров не было</div>
-  <div class="num" data-s="3" style="left:72.4cqw;top:30cqw;font-size:4.4cqw;width:26cqw">$0<small>картинки героев и кадров в ChatGPT</small></div>
-  <div class="num" data-s="3" style="left:72.4cqw;top:42cqw;font-size:4.4cqw;width:26cqw">0<small>актёров и съёмок</small></div>
+  <div class="t vid" data-s="3" style="left:49.2cqw;top:9.6cqw;width:17cqw;height:30.22cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700578.mp4" data-seg='[[3, 0, null]]'></video></div>
+  <div class="tg" data-s="3" style="left:67.4cqw;top:9.6cqw;width:32.6cqw"><span class="av" style="background:#8a6ee0">Е</span><div class="bb" style="font-size:1.02cqw"><b style="color:#b99cff">ЕIena Grehcovska</b>Где делала картинки и сколько потратила
+
+Картинки (герои и кадры): в ChatGPT, бесплатно. Лист героев и 7 стартовых кадров. Реальные баночки и флаконы нашего бренда подгрузила как образцы.
+Видео из картинок: Google Flow, 6 секунд на клип. Один клип = 10 бонусов.
+Бонусов Flow потрачено: около 140. Из них 50 на первую сборку из 5 клипов и около 90 на пересъёмки: исправляла логику сюжета, взгляд героев, вид банки.
+Музыка: Higgsfield, 2 трека по ~3,8 кредита, всего около 8 кредитов.
+Остальное: озвучки и актёров не было, голоса генерирует сам Flow. Монтаж, субтитры и обложка сделаны бесплатно.<i>22:53</i></div></div>
   <div class="t kin" style="left:0cqw;top:47.4cqw;width:47cqw;height:8.85cqw"><div>Видео · Видео · Видео · Видео · </div><div>обычными словами · обычными словами · обычными словами · обычными словами · </div><div>Видео · Видео · Видео · Видео · </div></div>
 </section>
 <section class="slide" data-steps="2" data-say="Как на нём зарабатывают. Пакет из восьми-двенадцати роликов стоит от трёхсот до тысячи двухсот долларов. Ты делаешь ролики тем, кто не хочет сниматься сам. (→) Григорий сделал ролик для аренды авто. (→) Дмитрий: пробный ролик для украинской шаурмы в Мюнхене.">
@@ -692,16 +701,15 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Что говорят ученики<br>про агента «Видео» —</div>
   <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Видео</span><span class="tab">Отзывы учеников</span></div>
   <div class="t vid" data-s="1" style="left:0cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700578.mp4" data-seg='[[1, 0, null]]'></video></div>
-  <div class="para" data-s="1" style="left:0cqw;top:44.68cqw;width:19.28cqw;font-size:1.05cqw">Елена: салон, «Чёрная пятница»</div>
   <div class="t vid" data-s="2" style="left:20.18cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700538.mp4" data-seg='[[2, 0, null]]'></video></div>
-  <div class="para" data-s="2" style="left:20.18cqw;top:44.68cqw;width:19.28cqw;font-size:1.05cqw">Григорий: аренда авто</div>
   <div class="t vid" data-s="3" style="left:40.36cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700539.mp4" data-seg='[[3, 0, null]]'></video></div>
-  <div class="para" data-s="3" style="left:40.36cqw;top:44.68cqw;width:19.28cqw;font-size:1.05cqw">Яна: агентство недвижимости</div>
   <div class="t vid" data-s="4" style="left:60.54cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700625.mp4" data-seg='[[4, 0, null]]'></video></div>
-  <div class="para" data-s="4" style="left:60.54cqw;top:44.68cqw;width:19.28cqw;font-size:1.05cqw">Дмитрий: шаурма в Мюнхене</div>
   <div class="t vid" data-s="5" style="left:80.72cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700633.mp4" data-seg='[[5, 0, null]]'></video></div>
-  <div class="para" data-s="5" style="left:80.72cqw;top:44.68cqw;width:19.28cqw;font-size:1.05cqw">Андрей Жила: AI-администратор</div>
-  <div class="t kin" style="left:0cqw;top:48.2cqw;width:100cqw;height:8.05cqw"><div>Елена · Григорий · Яна · Дмитрий · Андрей · Елена · Григорий · Яна · Дмитрий · Андрей · Елена · Григорий · Яна · Дмитрий · Андрей · Елена · Григорий · Яна · Дмитрий · Андрей · </div><div>Агент «Видео» · Агент «Видео» · Агент «Видео» · Агент «Видео» · </div></div>
+  <div class="tg" data-s="2" style="left:20.18cqw;top:44.6cqw;width:19.28cqw"><span class="av" style="background:#3a9cc4">П</span><div class="bb" style="font-size:0.9cqw"><b style="color:#6fc7e8">Проценко Григорий</b>Всем, привет! Первая проба<i>11:20</i></div></div>
+  <div class="tg" data-s="3" style="left:40.36cqw;top:44.6cqw;width:19.28cqw"><span class="av" style="background:#8a6ee0">Я</span><div class="bb" style="font-size:0.9cqw"><b style="color:#b99cff">Яна АН Лидер</b>Привет всем. Вот что получилось<i>11:27</i></div></div>
+  <div class="tg" data-s="4" style="left:60.54cqw;top:44.6cqw;width:19.28cqw"><span class="av" style="background:#d9822b">Д</span><div class="bb" style="font-size:0.9cqw"><b style="color:#e9a35c">Дмитрий Тетервак @tetervak</b>сделали пробный ролик для украинской шаурмы в Мюнхене<i>14:22</i></div></div>
+  <div class="tg" data-s="5" style="left:80.72cqw;top:44.6cqw;width:19.28cqw"><span class="av" style="background:#4fa64a">А</span><div class="bb" style="font-size:0.9cqw"><b style="color:#8fd18a">Андрей Жила</b>Всем привет! Пробы пера) Покритикуйте<i>00:29</i></div></div>
+  <div class="para" data-s="1" style="left:0cqw;top:44.6cqw;width:19.28cqw;font-size:1.05cqw">Елена: ролик салона к «Чёрной пятнице», герои и кадры из ChatGPT</div>
 </section>
 <section class="slide" data-steps="4" data-say="Дальше Монтаж. (→) Агент смотрит исходник и выбирает лучшие куски. (→) Собирает ролик с логикой, ритмом и акцентами. (→) Добавляет субтитры, графику и вставки для Reels, Shorts, TikTok и рекламы. (→) Монтажёр берёт от трёхсот до семисот долларов за пакет и работает в своём темпе. Агент ставится одной кнопкой. Справа реклама, которую он смонтировал.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.71cqw">Агент для монтажа делает<br>из сырого видео ролик —</div>
@@ -740,10 +748,13 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="row" data-s="1" style="left:0cqw;top:26.2cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">03</span><span class="x" style="font-size:1.9cqw;white-space:normal">Смотришь и просишь правку</span></div>
   <div class="chip" data-s="2" style="left:0;top:33.4cqw">Что делает агент</div>
   <div class="para" data-s="2" style="left:0cqw;top:37.2cqw;width:47cqw;font-size:1.35cqw">Режет по смыслу, ставит субтитры, графику и звуки, попадает в ритм музыки и сам пересматривает ролик</div>
-  <div class="t vid" data-s="3" style="left:49.2cqw;top:9.6cqw;width:23.96cqw;height:42.6cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700468.mp4" data-seg='[[3, 0, null]]'></video></div>
-  <div class="para" data-s="3" style="left:49.2cqw;top:53cqw;width:23.96cqw;font-size:1.05cqw">Ксюша: «всё достаточно просто»</div>
-  <div class="t vid" data-s="4" style="left:74.16cqw;top:9.6cqw;width:23.96cqw;height:42.6cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700445.mp4" data-seg='[[4, 0, null]]'></video></div>
-  <div class="para" data-s="4" style="left:74.16cqw;top:53cqw;width:23.96cqw;font-size:1.05cqw">Елена: «я ничего не записывала»</div>
+  <div class="t vid" data-s="3" style="left:49.2cqw;top:9.6cqw;width:26cqw;height:46.22cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700468.mp4" data-seg='[[3, 0, null]]'></video></div>
+  <div class="tg" data-s="3" style="left:76.4cqw;top:9.6cqw;width:23.6cqw"><span class="av" style="background:#d6577d">К</span><div class="bb" style="font-size:1cqw"><b style="color:#ef7a9c">Ксюша</b>Первое сделанное видео🤩 
+
+Очень круто все выходит, все достаточно просто, но мне еще изучать и изучать всё)) 
+
+Не хватает озвучки, над ней еще поработать нужно<i>20:58</i></div></div>
+  <div class="tg" data-s="4" style="left:76.4cqw;top:33cqw;width:23.6cqw"><span class="av" style="background:#8a6ee0">Е</span><div class="bb" style="font-size:1cqw"><b style="color:#b99cff">ЕIena Grehcovska</b>Ролик делал с аватара , я ничего не записывала<i>19:12</i></div></div>
   <div class="t kin" style="left:0cqw;top:47.4cqw;width:47cqw;height:8.85cqw"><div>Монтаж · Монтаж · Монтаж · Монтаж · </div><div>обычными словами · обычными словами · обычными словами · обычными словами · </div><div>Монтаж · Монтаж · Монтаж · Монтаж · </div></div>
 </section>
 <section class="slide" data-steps="2" data-say="Как на этом зарабатывают. (→) Пакет монтажа стоит от трёхсот до семисот долларов, и платят каждый месяц. Ты берёшь монтаж для экспертов и брендов, а монтирует агент. (→) Вот реклама нашего агента для сайтов: её целиком смонтировал агент для монтажа.">
@@ -771,7 +782,12 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="para" data-s="5" style="left:67.17cqw;top:38.92cqw;width:16.04cqw;font-size:1.05cqw">Євген: первый пробный</div>
   <div class="t vid" data-s="6" style="left:83.96cqw;top:9.6cqw;width:16.04cqw;height:28.52cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700480.mp4" data-seg='[[6, 0, null]]'></video></div>
   <div class="para" data-s="6" style="left:83.96cqw;top:38.92cqw;width:16.04cqw;font-size:1.05cqw">Андрій: экспертный рилс</div>
-  <div class="t kin" style="left:0cqw;top:43.4cqw;width:100cqw;height:12.85cqw"><div>Ринната · Ксюша · Anna · Елена · Євген · Андрій · Ринната · Ксюша · Anna · Елена · Євген · Андрій · Ринната · Ксюша · Anna · Елена · Євген · Андрій · Ринната · Ксюша · Anna · Елена · Євген · Андрій · </div><div>Агент для монтажа · Агент для монтажа · Агент для монтажа · Агент для монтажа · </div></div>
+  <div class="tg" data-s="1" style="left:0cqw;top:43.2cqw;width:50cqw"><span class="av" style="background:#d9822b">Р</span><div class="bb" style="font-size:0.92cqw"><b style="color:#e9a35c">Ринната</b>Добрый день 
+Инструмент монтажа просто шикарен 
+Благодарю , во всю применяю 
+Поделюсь сегодняшним Разбавлю бизнес ролики немного настроением конца недели ☺️
+Сделала ролик для нового релиза DJ трека мужа - агент даже понимает mp3 и распознает биты 🔥🔥🔥🔥<i>17:25</i></div></div>
+  <div class="tg" data-s="3" style="left:51cqw;top:43.2cqw;width:49cqw"><span class="av" style="background:#4fa64a">A</span><div class="bb" style="font-size:0.92cqw"><b style="color:#8fd18a">Anna Freydina</b>Это первая итерация по тз, пара запинок есть, но это очень круто, еще до правок🔥🙏<i>12:36</i></div></div>
 </section>
 <section class="slide" data-steps="4" data-say="Дальше Таргетолог. (→) Он разбирает бизнес и собирает рекламный кабинет. (→) Делает креативы и запускает рекламу. (→) И каждый день двигает бюджет туда, где заявки дешевле, а то, что сливает, отключает. (→) Живой таргетолог стоит от шестисот до трёх тысяч в месяц. Агент смотрит цифры каждый день, без выходных и отпусков.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.71cqw">Таргетолог запускает<br>рекламу и ведёт бюджет —</div>
@@ -807,9 +823,11 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
   <div class="row" data-s="1" style="left:0cqw;top:26.2cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">03</span><span class="x" style="font-size:1.9cqw;white-space:normal">Смотришь заявки</span></div>
   <div class="chip" data-s="2" style="left:0;top:33.4cqw">Что делает агент</div>
   <div class="para" data-s="2" style="left:0cqw;top:37.2cqw;width:47cqw;font-size:1.35cqw">Собирает кампанию, лид-форму и аудиторию, загружает креативы и каждый день двигает бюджет</div>
-  <div class="t" data-s="3" style="left:49.2cqw;top:9.6cqw;width:50.8cqw;height:28.57cqw"><img class="fill" src="../../a/otz-ag/vioryka-kejs.png" alt=""></div>
-  <div class="para" data-s="3" style="left:49.2cqw;top:39.17cqw;width:50.8cqw;font-size:1.25cqw">Виорика, недвижимость на Бали: «Раньше я думала, что таргет — это сложно. На деле AI-агент провёл меня по каждому шагу»</div>
-  <div class="t kin" style="left:0cqw;top:47.4cqw;width:100cqw;height:8.85cqw"><div>Таргетолог · Таргетолог · Таргетолог · Таргетолог · </div><div>обычными словами · обычными словами · обычными словами · обычными словами · </div><div>Таргетолог · Таргетолог · Таргетолог · Таргетолог · </div></div>
+  <div class="t" data-s="3" style="left:49.2cqw;top:9.6cqw;width:44.44cqw;height:25cqw"><img class="fill" src="../../a/otz-ag/vioryka-kejs.png" alt=""></div>
+  <div class="tg" data-s="3" style="left:49.2cqw;top:35.4cqw;width:50.8cqw"><span class="av" style="background:#d9822b">V</span><div class="bb" style="font-size:0.88cqw"><b style="color:#e9a35c">Viorika Ignat Hijazi</b>Хочу поделиться опытом работы с AI-таргетологом.
+
+Раньше я думала, что таргет — это сложно: бизнес-менеджеры, пиксели, токены, бесконечные настройки и страх слить бюджет. На деле AI-агент провёл меня по каждому шагу. Я подключила рекламный кабинет, а дальше агент сам собрал кампанию, лид-форму, аудиторию и загрузил креативы. От меня требовалось только подтверждать решения и делать то, что может сделать только владелец аккаунта. …<i>04:21</i></div></div>
+  <div class="t kin" style="left:0cqw;top:47.4cqw;width:47cqw;height:8.85cqw"><div>Таргетолог · Таргетолог · Таргетолог · Таргетолог · </div><div>обычными словами · обычными словами · обычными словами · обычными словами · </div><div>Таргетолог · Таргетолог · Таргетолог · Таргетолог · </div></div>
 </section>
 <section class="slide" data-steps="4" data-say="Как на этом зарабатывают. Ведение рекламы стоит от шестисот до трёх тысяч долларов в месяц. Вот Виорика, недвижимость на Бали. (→) Потратила на рекламу семьсот семнадцать долларов. (→) Семьдесят пять заявок. (→) По девять пятьдесят шесть за заявку. (→) И продана вилла.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на Таргетологе<br>зарабатывают —</div>
@@ -1115,5 +1133,6 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 
 </div><div id="vlad"></div><div id="notes"></div></div>
+<script src="bg.js"></script>
 <script src="pin.js"></script>
 </body></html>

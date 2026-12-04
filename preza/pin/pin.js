@@ -149,7 +149,7 @@ addEventListener('keydown',e=>{
   else if('fFаА'.includes(e.key)) (document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(()=>{});
   else if(e.key==='Home') show(0,0,0);
 });
-addEventListener('click',e=>{ (e.clientX<innerWidth*0.25)?prev():next() });
+addEventListener('click',e=>{ if(e.target.closest('a')) return; (e.clientX<innerWidth*0.25)?prev():next() });  // кнопка в продукт открывает его, слайд не листается
 const m=location.hash.match(/^#(\d+)(?:\.(\d+))?/);
 const i0=m?Math.min(S.length-1,Math.max(0,+m[1]-1)):0, s0=m&&m[2]?Math.min(+m[2],steps(S[i0])):0;
 S.forEach(s=>robInit(s));

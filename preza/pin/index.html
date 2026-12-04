@@ -12,7 +12,7 @@ body{display:grid;place-items:center;user-select:none}
 #stage{position:relative;width:min(100vw,calc(100vh*16/9));height:min(100vh,calc(100vw*9/16));background:#000;container-type:size;overflow:hidden}
 #stage{background:radial-gradient(62% 76% at 6% -4%,rgba(156,250,132,.05),rgba(0,0,0,0) 64%),radial-gradient(69% 84% at 42% 108%,rgba(0,196,255,.05),rgba(0,0,0,0) 66%),radial-gradient(49% 64% at 78% 30%,rgba(184,155,249,.03),rgba(0,0,0,0) 70%),#0d0e0f}
 #bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;display:block}
-.tg{position:absolute;display:flex;gap:.6cqw;align-items:flex-end}.tg .av{flex:0 0 2.3cqw;height:2.3cqw;border-radius:50%;display:grid;place-items:center;font:600 1.05cqw/1 -apple-system,BlinkMacSystemFont,Roboto,sans-serif;color:#fff}.tg .bb{flex:1;min-width:0;background:#1d2733;border-radius:1cqw 1cqw 1cqw .3cqw;padding:.65cqw .95cqw .45cqw;font-family:-apple-system,BlinkMacSystemFont,Roboto,sans-serif;line-height:1.3;color:#fff;white-space:pre-line}.tg .bb b{display:block;font-weight:600;margin-bottom:.2cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tg .bb i{display:block;text-align:right;font-style:normal;font-size:.75cqw;color:rgba(255,255,255,.45);margin-top:.15cqw}
+.tab.go{background:var(--lime);color:#0d0d0d;box-shadow:none;text-decoration:none;cursor:pointer;font-weight:600}.tab.go:hover{filter:brightness(1.1)}.tg{position:absolute;display:flex;gap:.6cqw;align-items:flex-end}.tg .av{flex:0 0 2.3cqw;height:2.3cqw;border-radius:50%;display:grid;place-items:center;font:600 1.05cqw/1 -apple-system,BlinkMacSystemFont,Roboto,sans-serif;color:#fff}.tg .bb{flex:1;min-width:0;background:#1d2733;border-radius:1cqw 1cqw 1cqw .3cqw;padding:.65cqw .95cqw .45cqw;font-family:-apple-system,BlinkMacSystemFont,Roboto,sans-serif;line-height:1.3;color:#fff;white-space:pre-line}.tg .bb b{display:block;font-weight:600;margin-bottom:.2cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.tg .bb i{display:block;text-align:right;font-style:normal;font-size:.75cqw;color:rgba(255,255,255,.45);margin-top:.15cqw}
 #screen{position:absolute;left:3.2cqw;top:4.4cqw;width:74cqw;aspect-ratio:16/9}
 #vlad{position:absolute;left:79.6cqw;top:11.6cqw;width:17.6cqw;height:31.2cqw;border-radius:1.1cqw;box-shadow:inset 0 0 0 .08cqw #313131}
 .slide{position:absolute;inset:0;container-type:size;opacity:0;visibility:hidden;transition:opacity .5s var(--ease),visibility 0s .5s}
@@ -363,7 +363,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Первое, где все сыпятся: где взять клиентов. Для этого Охотник. (→) По нише и городу он собирает компании с карт, сайтов, отзывов и соцсетей. (→) У каждой находит слабое место. (→) И каждой пишет своё первое сообщение. (→) Везде тебе давали инструмент и ни разу не давали клиента. Охотник даёт список компаний.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.71cqw">Охотник находит клиентов<br>для твоих услуг —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 1 · Найти</span><span class="tab">+1 агент</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 1 · Найти</span><a class="tab go" href="https://app.gigsflow.io" target="_blank" rel="noopener">Открыть Охотника ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-ohotnik-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · Охотник</b><span>Шаг 1 · Найти</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">По нише и городу собирает компании с карт, сайтов, отзывов и соцсетей</span></div>
@@ -378,7 +378,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="6" data-say="Как им пользоваться. (→) Ты пишешь Охотнику только нишу и город. Например, барбершопы в Киеве. (→) Он прочёсывает карты, весь город. Находит сто сорок семь компаний. Сто восемнадцать подходят, двадцать один отсеивает и пишет почему. (→) Для каждой находит, где у неё дыра: нет записи онлайн, сайт не открывается с телефона. (→) Собирает телефон, WhatsApp, Telegram, Instagram. (→) И пишет каждой своё письмо по её фактам. (→) Тебе остаётся нажать «Написать по очереди».">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как пользоваться:<br>пишешь нишу и город —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Охотник</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Охотник</span><a class="tab go" href="https://app.gigsflow.io" target="_blank" rel="noopener">Открыть Охотника ↗</a></div>
   <div class="inp" style="left:0cqw;top:9.4cqw;width:63cqw;height:5.6cqw"><div class="tx" data-type='Барбершопы, Киев' data-ts="1"><span class="ph">Напиши агенту…</span></div><div class="send"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
   <div class="t vid" style="left:0cqw;top:16.2cqw;width:63cqw;height:35.44cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/v/ohotnik-promo.mp4" data-seg='[[1, 4, 16], [2, 16, 22], [3, 25, 31], [4, 22, 25], [5, 31, 37], [6, 37, 38.8]]'></video></div>
   <div class="t white" style="left:64.2cqw;top:9.4cqw;width:11cqw;height:11cqw"><img class="fill" src="../../a/gen-pin/agent-ohotnik-fashion.jpg" alt=""></div>
@@ -392,7 +392,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Насколько это легко. (→) Ты пишешь нишу и город, смотришь компании и письма и жмёшь «отправить». (→) Всё остальное Охотник делает сам: прочёсывает весь город, отсеивает неподходящих, находит у каждой дыру, собирает контакты и пишет каждой своё письмо. (→) В Киеве он нашёл сто сорок семь барбершопов, сто восемнадцать подходят.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Охотник</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Охотник</span><a class="tab go" href="https://app.gigsflow.io" target="_blank" rel="noopener">Открыть Охотника ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Пишешь нишу и город</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Смотришь компании и письма</span></div>
@@ -406,7 +406,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Как он приводит деньги. (→) Охотник даёт список компаний с готовыми письмами. Из тридцати сообщений отвечают три-пять. Каждый ответ: это разговор о сайте, ролике или рекламе для этой компании. (→) Вот так это выглядит у Anna. Она сама разослала письма компаниям в Украине и Италии: сто семьдесят три отправила, шестьдесят одна ответила, одна оплатила сайт за двести пятьдесят долларов. Охотник делает эту работу за тебя.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как Охотник<br>приводит деньги —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Охотник</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Охотник</span><a class="tab go" href="https://app.gigsflow.io" target="_blank" rel="noopener">Открыть Охотника ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:4.6cqw;width:48cqw">3–5 из 30<small>отвечают на сообщения Охотника</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Охотник даёт список компаний с готовыми письмами. Из 30 сообщений отвечают 3–5. Каждый ответ: разговор о сайте, ролике или рекламе для этой компании</div>
@@ -419,7 +419,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Клиент ответил. Дальше Продавец. (→) Он отвечает днём и ночью: текстом, голосом и видеосообщениями. (→) Закрывает возражения и ведёт до заявки, записи или оплаты. (→) Помнит каждого клиента: где он сейчас и какой следующий шаг. (→) Вам пишут вечером, вы отвечаете утром, а к утру человек ушёл. Агент отвечает сразу. Справа оплаты, которые принёс наш AI-продавец.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Продавец ведёт<br>клиента до оплаты —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 2 · Договориться</span><span class="tab">Агент 05</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 2 · Договориться</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-prodavec-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · Продавец</b><span>Шаг 2 · Договориться</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">Отвечает днём и ночью текстом, голосом и видеосообщениями</span></div>
@@ -434,7 +434,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Как это выглядит в работе. (→) Клиент пишет: можно ещё зайти на курс? (→) Продавец сразу отвечает, ведёт к оплате и отправляет реквизиты. (→) А ты видишь все диалоги в аналитике: триста девяносто два диалога, шесть тысяч восемьсот шестьдесят восемь сообщений.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.82cqw">Как пользоваться:<br>Продавец отвечает сам —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Продавец</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Продавец</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="msgt" data-s="1" data-e="3" style="left:0cqw;top:9.4cqw;width:28.12cqw;height:46.45cqw"><img src="../../a/agstr/media-v4_na_chat1.jpg" alt=""></div>
   <div class="msgt" data-s="2" data-e="3" style="left:29.32cqw;top:9.4cqw;width:25.44cqw;height:46.45cqw"><img src="../../a/agstr/media-v4_na_chat2.jpg" alt=""></div>
   <div class="msgt" data-s="3" style="left:0cqw;top:9.4cqw;width:36.01cqw;height:46.45cqw"><img src="../../a/agstr/media-v4_na_chat3.jpg" alt=""></div>
@@ -448,7 +448,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Насколько это легко. (→) Ты смотришь диалоги, подключаешься там, где нужен человек, и получаешь оплату. (→) Переписку целиком ведёт агент. (→) Глеб так и пишет: агент от начала до конца закрыл сделку, а я даже счёт не выставлял.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Продавец</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Продавец</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Смотришь диалоги в аналитике</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Подключаешься, где нужен человек</span></div>
@@ -463,7 +463,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Как на нём зарабатывают. (→) Сборка и ведение продавца стоит около тысячи долларов. Ставишь его бизнесу, у которого заявки теряются в переписке. (→) Вот оплаты по пятьсот долларов за наш курс: эти продажи довёл до оплаты AI-продавец, сам, в переписке.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на Продавце<br>зарабатывают —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Продавец</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Продавец</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:5.4cqw;width:48cqw">$1 000<small>за сборку и ведение</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Ставишь продавца бизнесу, у которого заявки теряются в переписке. Это отдельная услуга тому же бизнесу, которому сделал сайт</div>
@@ -474,7 +474,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Что говорят ученики. (→) Глеб: агент от начала до конца закрыл сделку, а я даже счёт не выставлял. (→) Инне пятьдесят шесть. Её AI-менеджер ведёт переписку с туристами, и один диалог ей стоит шестьдесят восемь центов. Обычно в её нише диалог стоит от трёх до восьми долларов. Оба собрали таких продавцов сами на курсе.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Что говорят ученики<br>про своих продавцов —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Продавец</span><span class="tab">Отзывы учеников</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Продавец</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="msgt" data-s="1" style="left:0cqw;top:9.6cqw;width:47cqw;height:10.5cqw"><img src="../../a/uch/msg/gleb-bez-imeni.jpg" alt=""></div>
   <div class="para" data-s="1" style="left:0cqw;top:20.9cqw;width:47cqw;font-size:1.2cqw">Глеб: агент от начала до конца закрыл сделку. Собрал сам на курсе AI-Маркетолог</div>
   <div class="t vid" data-s="2" style="left:49.2cqw;top:9.6cqw;width:26cqw;height:46.22cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz/p3_03.mp4" data-seg='[[2, 0, 49]]'></video></div>
@@ -485,7 +485,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Дальше Консультант. (→) Это видеоконсультант на сайте и продавец по телефону. (→) Он знает продукт, отвечает на вопросы и снимает сомнения. (→) И ведёт разговор к заявке, записи или оплате. (→) Клиентам обычно отвечают только в рабочие часы. Агент отвечает круглосуточно.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.71cqw">Консультант отвечает<br>на сайте и по телефону —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 2 · Договориться</span><span class="tab">Агент 04</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 2 · Договориться</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://vlad-avatar-test.vercel.app/" target="_blank" rel="noopener">Поговорить ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-konsultant-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · Консультант</b><span>Шаг 2 · Договориться</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">Видеоконсультант на сайте и продавец по телефону</span></div>
@@ -498,7 +498,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Как это выглядит. (→) Человек открывает сайт и задаёт вопрос голосом. (→) Консультант отвечает, как живой менеджер. (→) И ведёт к записи или оплате.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.5cqw">Как пользоваться:<br>консультант отвечает сам —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Консультант</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Консультант</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://vlad-avatar-test.vercel.app/" target="_blank" rel="noopener">Поговорить ↗</a></div>
   <div class="t vid" style="left:0cqw;top:9.4cqw;width:30cqw;height:45cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/agstr/video_avatar-consultant.mp4" data-seg='[[1, 0, 40], [2, 40, 80], [3, 80, null]]'></video></div>
   <div class="para" style="left:31.6cqw;top:9.4cqw;width:31.4cqw;font-size:1.35cqw">Видеоконсультант на сайте: человек задаёт вопрос голосом, консультант отвечает голосом и ведёт к записи</div>
   <div class="t kin" style="left:31.6cqw;top:44.6cqw;width:31.4cqw;height:11.65cqw"><div>Консультант · Консультант · Консультант · Консультант · </div><div>днём и ночью · днём и ночью · днём и ночью · днём и ночью · </div></div>
@@ -510,7 +510,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Насколько это легко. (→) Ты даёшь агенту информацию о продукте, ставишь консультанта на сайт клиента и смотришь заявки. (→) Отвечает он сам, днём и ночью. (→) Роман Суббота, риэлтор из Днепра, поставил такого голосового помощника на экран у себя в офисе. Говорит, на клиентов эффект: что это?">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Консультант</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Консультант</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://vlad-avatar-test.vercel.app/" target="_blank" rel="noopener">Поговорить ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Даёшь агенту информацию о продукте</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Ставишь консультанта на сайт клиента</span></div>
@@ -525,7 +525,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Как на нём зарабатывают. (→) Сборка консультанта стоит от пятисот до двух тысяч долларов плюс ведение. (→) И ты добавляешь его к сайту, который уже сделал клиенту. Это вторая услуга тому же бизнесу, нового клиента искать не надо.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на Консультанте<br>зарабатывают —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Консультант</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Консультант</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://vlad-avatar-test.vercel.app/" target="_blank" rel="noopener">Поговорить ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:4.8cqw;width:48cqw">$500–2 000<small>за сборку плюс ведение</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Добавляешь консультанта к сайту, который уже сделал клиенту. Это вторая услуга тому же бизнесу, без поиска нового клиента</div>
@@ -547,7 +547,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Клиент заплатил, теперь работу делают агенты. Первый: Сайты. (→) Он собирает сайт или лендинг, который продаёт. (→) Квиз, который сам отбирает заявки. (→) Формы, аналитика, домен: за вечер, а не за недели. (→) Подрядчик делает сайт две недели и берёт полторы тысячи долларов. Агент собирает его за вечер.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Сайты, которые<br>приводят клиентов —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 3 · Сделать</span><span class="tab">Агент 01</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 3 · Сделать</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-sajty-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · Сайты</b><span>Шаг 3 · Сделать</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">Сайт или лендинг, который продаёт</span></div>
@@ -562,7 +562,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="6" data-say="Как пользоваться. (→) Ты пишешь агенту обычными словами: сделай сайт этому бизнесу, вот ссылки. Он сам разбирает карты, их сайт, Инстаграм, скачивает их фото. (→) Показывает три дизайна в движении, ты выбираешь. (→) Собирает сайт по шагам. (→) Сам проверяет на телефоне и компьютере, чинит мелкий текст и кнопки. (→) Не нравится кнопка, пишешь: сделай кнопку больше. (→) Агент отвечает: учёл.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.5cqw">Как пользоваться:<br>пишешь, какой сайт нужен —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Сайты</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Сайты</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="inp" style="left:0cqw;top:9.4cqw;width:63cqw;height:5.6cqw"><div class="tx" data-type='Сделай сайт этому бизнесу. Ссылки: <span class="lnk">Google Карты</span>, <span class="lnk">Инстаграм</span>' data-ts="1"><span class="ph">Напиши агенту…</span></div><div class="send"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
   <div class="t vid" data-s="1" data-e="2" style="left:0cqw;top:16.2cqw;width:63cqw;height:35.44cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/rec/slaid-02.mp4" data-seg='[[1, 0, null]]'></video></div>
   <div class="t vid" data-s="2" data-e="3" style="left:0cqw;top:16.2cqw;width:63cqw;height:35.44cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/rec/slaid-03.mp4" data-seg='[[2, 0, null]]'></video></div>
@@ -581,7 +581,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Насколько это легко. (→) Ты пишешь, какой сайт нужен, выбираешь дизайн и просишь правку словами. (→) Всё остальное делает агент. (→) Яна, агентство недвижимости, пишет: мой уровень в компьютере, это не знать, как нажать ладошку в зуме. А сработать с этим агентом, это что-то из мира фантастики. (→) Fedir: посидел ночку и сделал себе свой сайт. А Юлия пишет: мне сложнее было установить агента, чем сайт создать.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Сайты</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Сайты</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Пишешь, какой сайт нужен</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Выбираешь один из трёх дизайнов</span></div>
@@ -594,7 +594,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="5" data-say="Как на этом зарабатывают. Сайт стоит от двухсот пятидесяти до полутора тысяч долларов за пакет. (→) Оля, таргетолог: три сайта трём клиентам. (→) Глеб: пятьсот пятьдесят за сайт и сто пятьдесят каждый месяц за ведение. (→) Anna продала сайт за двести пятьдесят, сделку взяла в Вайбере. (→) Роман, риэлтор из Днепра, продал шесть сайтов по пятьсот. (→) Таня продала сайт за десять тысяч гривен, Ярослав делает сайты виллам по триста долларов.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на агенте «Сайты»<br>зарабатывают —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Сайты</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Сайты</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:4.8cqw;width:48cqw">$250–1 500<small>за пакет</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Подрядчик делает сайт 2 недели и берёт $1 500. Агент собирает его за вечер. Оля, Глеб, Anna, Роман и Таня продают сайты бизнесам</div>
@@ -609,7 +609,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="8" data-say="Что говорят ученики про сайты. (→) Оля: этот сайт он мне сделал для клиента за двадцать минут. (→) Катя. (→) Mykola: агент сам отловил обязательные для Германии страницы. (→) Валерия: первый сайт, суши в Варшаве. (→) Дмитрий: это просто разъёб. (→) Глеб: первый клиент на сайт и на ведение. (→) Ярослав: сайты виллам по триста долларов. (→) Таня.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Что говорят ученики<br>про агента «Сайты» —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Сайты</span><span class="tab">Отзывы учеников</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Сайты</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="msgt" data-s="1" style="left:0cqw;top:9.6cqw;width:29cqw;height:22.6cqw"><img src="../../a/uch/msg/olya-1.jpg" alt=""></div>
   <div class="msgt" data-s="2" style="left:33.7cqw;top:9.6cqw;width:24.6cqw;height:22.6cqw"><img src="../../a/uch/msg/kate-1.jpg" alt=""></div>
   <div class="msgt" data-s="3" style="left:67.4cqw;top:9.6cqw;width:32.6cqw;height:19.25cqw"><img src="../../a/uch/msg/mykola.jpg" alt=""></div>
@@ -622,7 +622,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="7" data-say="А вот сайты, которые агент собрал ученикам. (→) Киношкола Оли. (→) Суши в Варшаве. (→) Бургерная во Львове. (→) Шиномонтаж в Германии. (→) Работа водителям в США. (→) Цветочная мастерская. (→) Поездки в Тоскану. Всего сорок три сайта.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Сайты, которые агент<br>собрал ученикам —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Сайты</span><span class="tab">Сайты учеников</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Сайты</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="iph" data-s="1" style="left:0cqw;top:9.6cqw;width:12.91cqw"><div class="iph-in"><div class="iph-scr"><div class="island"></div><video muted playsinline preload="none" src="../../a/uch/m/starlife-filmschool.mp4" data-seg='[[1,0,null]]'></video></div></div></div>
   <div class="para" data-s="1" style="left:0cqw;top:37.71cqw;width:12.97cqw;font-size:0.95cqw">Оля: киношкола</div>
   <div class="iph" data-s="2" style="left:14.51cqw;top:9.6cqw;width:12.91cqw"><div class="iph-in"><div class="iph-scr"><div class="island"></div><video muted playsinline preload="none" src="../../a/uch/m/nabutok-sushi-ursus.mp4" data-seg='[[2,0,null]]'></video></div></div></div>
@@ -642,7 +642,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Дальше Видео. (→) Агент сам пишет сценарий и раскадровку под площадку. (→) Человек в кадре создан нейросетью. (→) Озвучка и монтаж без камеры и без съёмочного дня. (→) Обычно рекламный ролик значит съёмку, актёра и монтажёра. Агенту камера не нужна.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Агент «Видео» снимает<br>ролик без камеры —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 3 · Сделать</span><span class="tab">Агент 03</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 3 · Сделать</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-video-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · Видео</b><span>Шаг 3 · Сделать</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">Сам пишет сценарий и раскадровку под площадку</span></div>
@@ -657,7 +657,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Как пользоваться. (→) Ты пишешь, какой ролик нужен. Агент пишет сценарий и раскадровку. (→) Генерирует сцены, человек в кадре создан нейросетью. (→) Ставит озвучку и монтирует. Вот ролик, который сделал агент.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.41cqw">Как пользоваться:<br>пишешь, какой ролик нужен —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Видео</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Видео</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="inp" style="left:0cqw;top:9.4cqw;width:63cqw;height:5.6cqw"><div class="tx" data-type='Сделай рекламный ролик для фитнес-приложения' data-ts="1"><span class="ph">Напиши агенту…</span></div><div class="send"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
   <div class="t vid" style="left:0cqw;top:16.2cqw;width:63cqw;height:35.44cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/agstr/video_ai-video.mp4" data-seg='[[1, 0, 6], [2, 6, 11], [3, 11, null]]'></video></div>
   <div class="t white" style="left:64.2cqw;top:9.4cqw;width:11cqw;height:11cqw"><img class="fill" src="../../a/gen-pin/agent-video-fashion.jpg" alt=""></div>
@@ -668,7 +668,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Насколько это легко. (→) Ты пишешь, какой ролик нужен, смотришь сценарий и просишь правку словами. (→) Остальное делает агент. (→) Елена сделала так ролик своему салону к «Чёрной пятнице»: героев и кадры сделала в ChatGPT бесплатно, озвучки и актёров не было.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Видео</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Видео</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Пишешь, какой ролик нужен</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Смотришь сценарий и раскадровку</span></div>
@@ -687,7 +687,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Как на нём зарабатывают. Пакет из восьми-двенадцати роликов стоит от трёхсот до тысячи двухсот долларов. Ты делаешь ролики тем, кто не хочет сниматься сам. (→) Григорий сделал ролик для аренды авто. (→) Дмитрий: пробный ролик для украинской шаурмы в Мюнхене.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на агенте «Видео»<br>зарабатывают —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Видео</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Видео</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:4.8cqw;width:48cqw">$300–1 200<small>за пакет 8–12 роликов</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Делаешь ролики для рекламы и соцсетей тем, кто не хочет сниматься сам. Камера, актёр и съёмочный день не нужны</div>
@@ -699,7 +699,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="5" data-say="Ролики, которые ученики сделали с этим агентом. (→) Елена: ролик салона к «Чёрной пятнице». (→) Григорий: первая проба, аренда авто. (→) Яна: «вот что получилось», агентство недвижимости. (→) Дмитрий: шаурма в Мюнхене. (→) Андрей Жила: пробы пера, ролик AI-администратора.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Что говорят ученики<br>про агента «Видео» —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Видео</span><span class="tab">Отзывы учеников</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Видео</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="t vid" data-s="1" style="left:0cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700578.mp4" data-seg='[[1, 0, null]]'></video></div>
   <div class="t vid" data-s="2" style="left:20.18cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700538.mp4" data-seg='[[2, 0, null]]'></video></div>
   <div class="t vid" data-s="3" style="left:40.36cqw;top:9.6cqw;width:19.28cqw;height:34.28cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700539.mp4" data-seg='[[3, 0, null]]'></video></div>
@@ -713,7 +713,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Дальше Монтаж. (→) Агент смотрит исходник и выбирает лучшие куски. (→) Собирает ролик с логикой, ритмом и акцентами. (→) Добавляет субтитры, графику и вставки для Reels, Shorts, TikTok и рекламы. (→) Монтажёр берёт от трёхсот до семисот долларов за пакет и работает в своём темпе. Агент ставится одной кнопкой. Справа реклама, которую он смонтировал.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.71cqw">Агент для монтажа делает<br>из сырого видео ролик —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 3 · Сделать</span><span class="tab">Агент 02</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 3 · Сделать</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-montazh-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · Монтаж</b><span>Шаг 3 · Сделать</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">Смотрит исходник и выбирает лучшие куски</span></div>
@@ -728,7 +728,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Как пользоваться. (→) Ты даёшь агенту своё сырое видео. (→) Он режет по смыслу, ставит субтитры, графику и звуки. (→) И сам пересматривает готовый ролик как критик.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как пользоваться:<br>даёшь сырое видео —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Монтаж</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Монтаж</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="inp" style="left:0cqw;top:9.4cqw;width:63cqw;height:5.6cqw"><div class="tx" data-type='Смонтируй рилс из этого видео' data-ts="1"><span class="ph">Напиши агенту…</span></div><div class="send"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
   <div class="t vid" data-s="1" style="left:0cqw;top:16.2cqw;width:40cqw;height:22.5cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/agstr/video_montazh_do.mp4" data-seg='[[1, 0, null]]'></video></div>
   <div class="para" data-s="1" style="left:0cqw;top:39.7cqw;width:40cqw;font-size:1.2cqw">Исходник: человек говорит в камеру</div>
@@ -741,7 +741,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Насколько это легко. (→) Ты даёшь сырое видео, пишешь, какой ролик нужен, и смотришь. (→) Остальное делает агент. (→) Ксюша: первое сделанное видео, очень круто всё выходит, всё достаточно просто. (→) Елена: ролик делала с аватара, я ничего не записывала.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Монтаж</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Монтаж</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Даёшь сырое видео</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Пишешь, какой ролик нужен</span></div>
@@ -759,7 +759,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Как на этом зарабатывают. (→) Пакет монтажа стоит от трёхсот до семисот долларов, и платят каждый месяц. Ты берёшь монтаж для экспертов и брендов, а монтирует агент. (→) Вот реклама нашего агента для сайтов: её целиком смонтировал агент для монтажа.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на монтаже<br>зарабатывают —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Монтаж</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Монтаж</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:5cqw;width:48cqw">$300–700<small>за пакет, каждый месяц</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Берёшь монтаж роликов для экспертов и брендов на ежемесячной оплате. Ролики монтирует агент</div>
@@ -769,7 +769,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="6" data-say="Ролики, которые ученики смонтировали агентом. (→) Ринната: инструмент монтажа просто шикарен, агент даже понимает mp3 и распознаёт биты. (→) Ксюша: первое сделанное видео. (→) Anna: первая итерация по ТЗ, это очень круто ещё до правок. (→) Елена: ролик делала с аватара, я ничего не записывала. (→) Євген: перший пробний ролик. (→) Андрій: пробний ролик для експертного рілса.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Что говорят ученики<br>про агента «Монтаж» —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Монтаж</span><span class="tab">Отзывы учеников</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Монтаж</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="t vid" data-s="1" style="left:0cqw;top:9.6cqw;width:16.04cqw;height:28.52cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700467.mp4" data-seg='[[1, 0, null]]'></video></div>
   <div class="para" data-s="1" style="left:0cqw;top:38.92cqw;width:16.04cqw;font-size:1.05cqw">Ринната: клип к треку мужа</div>
   <div class="t vid" data-s="2" style="left:16.79cqw;top:9.6cqw;width:16.04cqw;height:28.52cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/otz-ag/700468.mp4" data-seg='[[2, 0, null]]'></video></div>
@@ -791,7 +791,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Дальше Таргетолог. (→) Он разбирает бизнес и собирает рекламный кабинет. (→) Делает креативы и запускает рекламу. (→) И каждый день двигает бюджет туда, где заявки дешевле, а то, что сливает, отключает. (→) Живой таргетолог стоит от шестисот до трёх тысяч в месяц. Агент смотрит цифры каждый день, без выходных и отпусков.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.71cqw">Таргетолог запускает<br>рекламу и ведёт бюджет —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 3 · Сделать</span><span class="tab">Агент 06</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 3 · Сделать</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://evmina-deploy.vercel.app/" target="_blank" rel="noopener">Кабинет ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-reklama-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · Таргетолог</b><span>Шаг 3 · Сделать</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">Разбирает бизнес и собирает рекламный кабинет</span></div>
@@ -805,7 +805,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Как пользоваться. (→) Ты пишешь, что продаём. Агент собирает кабинет и объявления. (→) И каждый день смотрит цифры: расходы, покупки, цену покупки, и двигает бюджет.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как пользоваться:<br>пишешь, что продаём —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Таргетолог</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Таргетолог</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://evmina-deploy.vercel.app/" target="_blank" rel="noopener">Кабинет ↗</a></div>
   <div class="inp" style="left:0cqw;top:9.4cqw;width:63cqw;height:5.6cqw"><div class="tx" data-type='Запусти рекламу в Instagram на заявки' data-ts="1"><span class="ph">Напиши агенту…</span></div><div class="send"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
   <div class="t" data-s="1" data-e="2" style="left:0cqw;top:16.2cqw;width:63cqw;height:38.89cqw"><img class="fill" src="../../a/agstr/img_reklama_ad-objavleniya.webp" alt=""></div>
   <div class="t" data-s="2" style="left:0cqw;top:16.2cqw;width:63cqw;height:37.27cqw"><img class="fill" src="../../a/agstr/img_reklama_ad1.jpg" alt=""></div>
@@ -816,7 +816,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Насколько это легко. (→) Ты подключаешь кабинет и подтверждаешь решения агента. (→) Кампанию, лид-форму, аудиторию и креативы собирает он. (→) Виорика так и пишет: раньше я думала, что таргет, это сложно. На деле AI-агент провёл меня по каждому шагу.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Таргетолог</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Таргетолог</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://evmina-deploy.vercel.app/" target="_blank" rel="noopener">Кабинет ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Подключаешь рекламный кабинет</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Подтверждаешь решения агента</span></div>
@@ -831,7 +831,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="Как на этом зарабатывают. Ведение рекламы стоит от шестисот до трёх тысяч долларов в месяц. Вот Виорика, недвижимость на Бали. (→) Потратила на рекламу семьсот семнадцать долларов. (→) Семьдесят пять заявок. (→) По девять пятьдесят шесть за заявку. (→) И продана вилла.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на Таргетологе<br>зарабатывают —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Таргетолог</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Таргетолог</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://evmina-deploy.vercel.app/" target="_blank" rel="noopener">Кабинет ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:4.8cqw;width:48cqw">$600–3 000<small>в месяц за ведение рекламы</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Ведёшь рекламу клиентов на ежемесячной оплате, кабинеты двигает агент</div>
@@ -844,7 +844,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Что говорят ученики. (→) Таня: спасибо за агента по таргету, он космический. (→) Виорика: семьдесят пять заявок по девять пятьдесят шесть и первая продажа.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:2.6cqw">Что говорят ученики<br>про агента «Таргетолог» —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Таргетолог</span><span class="tab">Отзывы учеников</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Таргетолог</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a><a class="tab go" href="https://evmina-deploy.vercel.app/" target="_blank" rel="noopener">Кабинет ↗</a></div>
   <div class="msgt" data-s="1" style="left:0cqw;top:9.6cqw;width:47cqw;height:33.74cqw"><img src="../../a/otz-ag/scr/tanya-target.jpg" alt=""></div>
   <div class="para" data-s="1" style="left:0cqw;top:44.34cqw;width:47cqw;font-size:1.25cqw">Таня Комишная: «Спасибо тебе за мотивацию и за агента по таргету — он космический»</div>
   <div class="t" data-s="2" style="left:49.2cqw;top:9.6cqw;width:50.8cqw;height:28.57cqw"><img class="fill" src="../../a/otz-ag/vioryka-kejs.png" alt=""></div>
@@ -852,7 +852,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="4" data-say="И SEO. (→) Агент делает так, чтобы бизнес находили в поиске и на картах. (→) И в ответах нейросетей, когда у них спрашивают совет. (→) Без платной рекламы, поэтому трафик не выключается. (→) Владелец трёх клиник узнал, что ChatGPT говорил пациентам: клиники закрыты. Агент исправляет то, что нейросети знают о бизнесе.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Агент SEO: бизнес<br>советуют нейросети —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">Шаг 3 · Сделать</span><span class="tab">Агент 07</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">Шаг 3 · Сделать</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="t white" style="left:0cqw;top:9.4cqw;width:27cqw;height:27cqw"><img class="fill" src="../../a/gen-pin/agent-seo-fashion.jpg" alt=""></div>
   <div class="who" style="left:0cqw;top:37.4cqw"><b>Агент · SEO</b><span>Шаг 3 · Сделать</span></div>
   <div class="row" data-s="1" style="left:29cqw;top:9.6cqw;width:34cqw;align-items:flex-start"><span class="n" style="font-size:2.4cqw;width:3.48cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.6cqw;white-space:normal">Бизнес находят в поиске и на картах</span></div>
@@ -866,7 +866,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Как пользоваться. (→) Ты даёшь сайт бизнеса. Агент проверяет поиск, карты и ответы нейросетей. (→) Находит ошибки и правит страницы. (→) И бизнес начинают советовать нейросети.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как пользоваться:<br>даёшь сайт бизнеса —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">SEO</span><span class="tab">Живой экран</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">SEO</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="inp" style="left:0cqw;top:9.4cqw;width:63cqw;height:5.6cqw"><div class="tx" data-type='Проверь, советует ли ChatGPT этот бизнес, и исправь' data-ts="1"><span class="ph">Напиши агенту…</span></div><div class="send"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></div></div>
   <div class="t vid" style="left:0cqw;top:16.2cqw;width:39.65cqw;height:39.65cqw;box-shadow:inset 0 0 0 .1cqw rgba(255,255,255,.3)"><video muted playsinline preload="none" src="../../a/agstr/video_ai-seo.mp4" data-seg='[[1, 0, 11], [2, 11, 22], [3, 22, null]]'></video></div>
   <div class="para" data-s="1" style="left:41.05cqw;top:16.2cqw;width:21.95cqw;font-size:1.3cqw">Покупатель спрашивает нейросеть, у кого купить. Нейросеть советует бизнес, и он получает оплату без рекламы</div>
@@ -878,7 +878,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="3" data-say="Насколько это легко. (→) Ты даёшь сайт, смотришь, что нашёл агент, и отдаёшь отчёт клиенту. (→) Проверяет и правит агент. (→) Tetiana три года платила за SEO на старом сайте, результат ноль. Сделала новый сайт, и через нейросеть пришёл первый клиент: дедушка семидесяти лет спросил ChatGPT, у кого забронировать жильё.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3.09cqw">Насколько это легко —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">SEO</span><span class="tab">Что делаешь ты</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">SEO</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Что делаешь ты</div>
   <div class="row" data-s="1" style="left:0cqw;top:13.4cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">01</span><span class="x" style="font-size:1.9cqw;white-space:normal">Даёшь сайт бизнеса</span></div>
   <div class="row" data-s="1" style="left:0cqw;top:19.8cqw;width:47cqw;align-items:flex-start"><span class="n" style="font-size:2.8cqw;width:4.06cqw;flex:0 0 auto">02</span><span class="x" style="font-size:1.9cqw;white-space:normal">Смотришь, что нашёл агент</span></div>
@@ -890,7 +890,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Как на этом зарабатывают. Сеолог берёт от четырёхсот до тысячи восьмисот долларов в месяц. (→) Аня Коцур: клиента процитировали нейросети семьдесят три раза за три с половиной недели. Теперь она продаёт GEO-аудит. (→) Александр Духно делает SEO-аудиты в Германии, там такой аудит стоит от полутора до двух с половиной тысяч евро.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Как на SEO<br>зарабатывают —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">SEO</span><span class="tab">Цена услуги</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">SEO</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="chip" style="left:0;top:9.6cqw">Цена услуги</div>
   <div class="num" data-s="1" style="left:0cqw;top:13cqw;font-size:4.8cqw;width:48cqw">$400–1 800<small>в месяц за пакет</small></div>
   <div class="para" data-s="1" style="left:0cqw;top:26.4cqw;width:47cqw;font-size:1.35cqw">Сеолог берёт $400–1 800 в месяц. Ту же работу ты делаешь агентом</div>
@@ -901,7 +901,7 @@ body.n #notes{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 
 </section>
 <section class="slide" data-steps="2" data-say="Что говорят ученики. (→) Tetiana: две недели назад я получила первого клиента из нейросетей через наш сайт. (→) Аня Коцур: переходы из ChatGPT на сайт её клиента.">
   <div class="big scr" data-s="0" style="left:0;top:0;font-size:3cqw">Что говорят ученики<br>про агента «SEO» —</div>
-  <div class="tabs" style="right:0;top:0.3cqw;width:33cqw"><span class="tab w">SEO</span><span class="tab">Отзывы учеников</span></div>
+  <div class="tabs" style="right:0;top:0.3cqw;width:34cqw"><span class="tab w">SEO</span><a class="tab go" href="https://claude.ai/new" target="_blank" rel="noopener">Открыть в Claude ↗</a></div>
   <div class="msgt" data-s="1" style="left:0cqw;top:9.6cqw;width:42.16cqw;height:46.4cqw"><img src="../../a/otz-ag/scr/tetiana-msg.jpg" alt=""></div>
   <div class="msgt" data-s="2" style="left:49.2cqw;top:9.6cqw;width:50.8cqw;height:19.8cqw"><img src="../../a/otz-ag/scr/anya-graf.jpg" alt=""></div>
   <div class="para" data-s="2" style="left:49.2cqw;top:30.4cqw;width:50.8cqw;font-size:1.25cqw">Аня Коцур: переходы из ChatGPT на сайт клиента</div>

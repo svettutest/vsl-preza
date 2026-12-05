@@ -27,8 +27,13 @@
     if (i === cur) return;
     cur = i; waiting = false; cancelAnimationFrame(raf);
     const a = AV[i + 1];
-    if (!a) { v.pause(); v.removeAttribute('src'); box.classList.remove('on'); if (auto) setTimeout(goNext, 2500); return }
-    box.classList.add('on'); v.src = a.src; v.currentTime = 0;
+    const has = x => v.src.endsWith(x.src.replace(/^(\.\.\/)+/, ''));   // ролик уже стоит в плеере, не грузить заново
+    if (!a) {
+      v.pause(); box.classList.remove('on');
+      const nx = AV[i + 2]; if (nx && !has(nx)) v.src = nx.src;            // заранее грузим ролик следующего слайда
+      if (auto) setTimeout(goNext, 2500); return
+    }
+    box.classList.add('on'); if (!has(a)) v.src = a.src; v.currentTime = 0;
     v.play().then(() => auto && tick()).catch(() => {});
     near(i + 1);
   });

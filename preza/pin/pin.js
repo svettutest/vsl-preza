@@ -130,6 +130,7 @@ function apply(dir){
   if(s.dataset.rob){ if(dir>0 && robPlan(s)[st]){ robSetBefore(s); robGo(s) } else robSet(s) }
   document.getElementById('notes').innerHTML=`<b>${si+1}/${S.length} · шаг ${st}/${steps(s)}</b> &nbsp; ${s.dataset.say||''}`;
   history.replaceState(null,'',`#${si+1}.${st}`);
+  document.dispatchEvent(new CustomEvent('pin',{detail:{si,st,dir}}));   // для аватара Влада (avatar.js)
 }
 function robSetBefore(s){ // перед ходом: стоять там, где закончил прошлый шаг
   const keep=st; st=keep-1; robSet(s); st=keep;

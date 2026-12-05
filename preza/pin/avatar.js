@@ -38,6 +38,7 @@
     near(i + 1);
   });
   v.addEventListener('ended', () => { if (auto) { while (st < (AV[si + 1] ? AV[si + 1].t.length : 0)) next(); goNext() } });
+  { const nx = AV[si + 1] || AV[si + 2]; if (nx) v.src = nx.src }   // при открытии сразу грузим ближайший ролик Влада
   if (auto) {   // звук в браузере стартует только после нажатия
     const o = document.createElement('div'); o.id = 'avgo'; o.textContent = '▶ Нажми, чтобы Влад начал';
     document.body.appendChild(o);
